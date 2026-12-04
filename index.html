@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="CloudPulse Pricing — Simple, transparent SaaS subscription plans with monthly and annual billing, feature comparison matrix, and interactive FAQ." />
+  <title>CloudPulse Pricing | Simple, Transparent Plans That Scale With You</title>
+
+  <!-- Google Font: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- ========================================================================
+       1. TOP STICKY BRAND HEADER
+       ======================================================================== -->
+  <header class="top-navbar">
+    <div class="container navbar-inner">
+      <a href="#pricing-top" class="brand-link" aria-label="CloudPulse Pricing Home">
+        <span class="brand-icon" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"></path>
+          </svg>
+        </span>
+        Cloud<span>Pulse</span>
+      </a>
+
+      <nav class="nav-quick-links" aria-label="Page Sections">
+        <a href="#plans">Plans</a>
+        <a href="#compare">Compare Features</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="pricing-top">
+    <!-- ======================================================================
+         2. HERO HEADER & INTERACTIVE MONTHLY / YEARLY BILLING TOGGLE
+         ====================================================================== -->
+    <section class="container pricing-hero" aria-labelledby="pricing-heading">
+      <div class="hero-eyebrow">CloudPulse Pricing</div>
+      <h1 id="pricing-heading" class="hero-title">Simple, Transparent Plans That Scale With You</h1>
+      <p class="hero-subtitle">
+        Start free for 14 days with full access. Upgrade, downgrade, or switch between monthly and annual billing at any time.
+      </p>
+
+      <!-- Accessible Billing Switch -->
+      <div class="billing-control" role="group" aria-label="Billing frequency selector">
+        <span id="label-monthly" class="billing-label is-active">Monthly</span>
+
+        <button
+          type="button"
+          id="billing-toggle"
+          class="toggle-switch"
+          role="switch"
+          aria-checked="false"
+          aria-labelledby="label-monthly label-yearly"
+        >
+          <span class="toggle-thumb" aria-hidden="true"></span>
+        </button>
+
+        <span id="label-yearly" class="billing-label">Yearly</span>
+        <span class="save-badge">Save 20%</span>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         3. THREE PRICING CARDS (CSS GRID)
+         ====================================================================== -->
+    <section id="plans" class="container plans-section" aria-label="Subscription Plans">
+      <div id="plans-grid" class="plans-grid"></div>
+    </section>
+
+    <!-- ======================================================================
+         4. BONUS CHALLENGE: DETAILED FEATURE COMPARISON MATRIX
+         ====================================================================== -->
+    <section id="compare" class="container comparison-section" aria-labelledby="compare-heading">
+      <div class="section-header">
+        <span class="section-eyebrow">Side-by-Side Breakdown</span>
+        <h2 id="compare-heading" class="section-title">Compare Plan Capabilities</h2>
+        <p class="section-desc">
+          Inspect every workspace quota, collaboration tool, and enterprise security control across all three tiers.
+        </p>
+      </div>
+
+      <div class="table-scroll-wrapper">
+        <table class="comparison-table">
+          <thead>
+            <tr>
+              <th scope="col">Features &amp; Quotas</th>
+              <th scope="col">
+                Basic
+                <span class="th-subprice" data-table-price="basic">$12 / mo</span>
+              </th>
+              <th scope="col" class="col-popular">
+                Standard (Popular)
+                <span class="th-subprice" data-table-price="standard">$29 / mo</span>
+              </th>
+              <th scope="col">
+                Premium
+                <span class="th-subprice" data-table-price="premium">$79 / mo</span>
+              </th>
+            </tr>
+          </thead>
+          <tbody id="comparison-tbody"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         5. BONUS CHALLENGE: INTERACTIVE FAQ ACCORDION
+         ====================================================================== -->
+    <section id="faq" class="container faq-section" aria-labelledby="faq-heading">
+      <div class="section-header">
+        <span class="section-eyebrow">Got Questions?</span>
+        <h2 id="faq-heading" class="section-title">Frequently Asked Questions</h2>
+        <p class="section-desc">
+          Everything you need to know about CloudPulse billing, trials, team seats, and plan upgrades.
+        </p>
+      </div>
+
+      <div id="faq-list" class="faq-list"></div>
+    </section>
+  </main>
+
+  <!-- ========================================================================
+       6. TRUST BAR & FOOTER
+       ======================================================================== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="trust-pills" aria-label="Subscription Guarantees">
+        <span class="trust-pill-item">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polyline points="20 6 9 17 4 12"></polyline>
+          </svg>
+          14-day free trial
+        </span>
+        <span class="trust-pill-item">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polyline points="20 6 9 17 4 12"></polyline>
+          </svg>
+          No credit card required
+        </span>
+        <span class="trust-pill-item">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polyline points="20 6 9 17 4 12"></polyline>
+          </svg>
+          Cancel anytime
+        </span>
+      </div>
+      <p class="footer-copy">&copy; <span id="footer-year"></span> CloudPulse Technologies Inc. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- ========================================================================
+       7. INTERACTIVE PLAN SELECTION MODAL
+       ======================================================================== -->
+  <div
+    id="plan-modal-backdrop"
+    class="modal-backdrop"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="modal-plan-title"
+    hidden
+  >
+    <div class="modal-card">
+      <div class="modal-top">
+        <span id="modal-billing-badge" class="modal-badge">Monthly Billing</span>
+        <button type="button" id="modal-close-btn" class="modal-close" aria-label="Close plan selection dialog">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+
+      <h2 id="modal-plan-title" class="modal-title">Start with CloudPulse Standard</h2>
+      <p class="modal-sub">Includes a full 14-day free trial. You won’t be charged until your trial ends.</p>
+
+      <div class="summary-box">
+        <div class="summary-row">
+          <span>Selected Tier</span>
+          <strong id="summary-tier-name">Standard Plan</strong>
+        </div>
+        <div class="summary-row">
+          <span>Billing Cycle</span>
+          <strong id="summary-cycle">Monthly</strong>
+        </div>
+        <div class="summary-row">
+          <span>Annual Savings</span>
+          <strong id="summary-savings" style="color: var(--emerald-600);">$0 / yr</strong>
+        </div>
+        <div class="summary-row is-total">
+          <span>Due After 14-Day Trial</span>
+          <span id="summary-total">$29 / month</span>
+        </div>
+      </div>
+
+      <div id="modal-success-note" class="modal-success-note" role="status" aria-live="polite">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <polyline points="20 6 9 17 4 12"></polyline>
+        </svg>
+        <span id="modal-success-text">Your 14-day CloudPulse trial workspace has been provisioned!</span>
+      </div>
+
+      <button type="button" id="modal-confirm-btn" class="modal-confirm-btn">
+        Start 14-Day Free Trial
+      </button>
+    </div>
+  </div>
+
+  <!-- ========================================================================
+       8. ES6 JAVASCRIPT: DATA-DRIVEN PLANS, ANIMATED PRICES, TABLE & FAQ
+       ======================================================================== -->
+ <script src="script.js"></script>
+</body>
+</html>
